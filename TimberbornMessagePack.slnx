@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="DeserializeTest/DeserializeTest.csproj" Id="c2c056d2-e0d8-4caa-8e78-b3912686afd7" />
+  <Project Path="Formatters/Formatters.csproj" Id="d5d1c830-011f-40b5-a300-9059be329a63" />
+  <Project Path="JsonToMessagePack\JsonToMessagePack.csproj" />
+  <Project Path="RoundTrip/RoundTrip.csproj" Id="79980215-e9fe-4b61-8714-a20be08b70c3" />
+  <Project Path="SerializeTest/SerializeTest.csproj" Id="6eee5af9-81d0-4ece-a369-62d97014bb42" />
+  <Project Path="WorldSerialization/WorldSerialization.csproj" Id="bdb94458-a59b-4fcf-8c86-24e1b4d66325" />
+</Solution>
